@@ -1,0 +1,1 @@
+{ "name": "todor-mods", "owner": { "name": "Todor" }, "plugins": [{ "name": "limit-anzeige", "source": "./limit-anzeige" }] }
